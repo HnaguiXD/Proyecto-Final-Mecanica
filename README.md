@@ -1,9 +1,10 @@
 # Simulador de cargas eléctricas, fuerzas y campo eléctrico
 
 **Integrantes:** 
-Nungaray Mendoza Juan Eduardo
-Estrada Madiedo Luis Sergio
+Nungaray Mendoza Juan Eduardo,
+Estrada Madiedo Luis Sergio,
 Freddy
+
 **Asignatura:** Mecánica y Electromagnetismo, proyecto final del tercer parcial.
 
 ## Descripción
