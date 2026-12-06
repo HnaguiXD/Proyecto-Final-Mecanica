@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulador de cargas, fuerzas y campo eléctrico</title>
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<div id="panel"></div>
+<div id="stage">
+  <canvas id="lienzo"></canvas>
+  <div id="titulo"></div>
+  <div id="leyenda">
+    <div><i class="o" style="background:#ef4444"></i>Carga positiva</div>
+    <div><i class="o" style="background:#3b82f6"></i>Carga negativa</div>
+    <div><i style="background:#a78bfa"></i>Fuerza individual</div>
+    <div><i style="background:#10b981"></i>Fuerza neta</div>
+    <div><i style="background:#f59e0b"></i>Campo E en un punto P</div>
+    <div><i style="background:#cbd5e1"></i>Dirección del campo / líneas</div>
+    <div><i style="background:#22d3ee"></i>Línea equipotencial (V)</div>
+    <div><i style="background:#fde047"></i>Cinta métrica</div>
+  </div>
+</div>
+<script src="js/nucleo/fisica.js"></script>
+<script src="js/datos/casos.js"></script>
+<script src="js/vista/lienzo.js"></script>
+<script src="js/vista/resultados.js"></script>
+<script src="js/vista/interfaz.js"></script>
+</body>
+</html>
