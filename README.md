@@ -3,7 +3,7 @@
 **Integrantes:** 
 Nungaray Mendoza Juan Eduardo,
 Estrada Madiedo Luis Sergio,
-Freddy
+Andrés Aragón Fredy 
 
 **Asignatura:** Mecánica y Electromagnetismo, proyecto final del tercer parcial.
 
