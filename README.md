@@ -11,7 +11,7 @@ Andrés Aragón Fredy
 Simulador interactivo de cargas puntuales en 1D o 2D. Calcula con la ley de Coulomb las fuerzas individuales y la fuerza neta sobre una carga elegida, y el campo eléctrico total (superposición) en puntos definidos por el usuario. Muestra vectores de campo, líneas de campo y un mapa de intensidad.
 
 ## Lenguaje y librerías
-HTML5 Canvas y JavaScript puro. No usa librerías externas ni requiere instalación.
+HTML5 Canvas y JavaScript. No usa librerías externas ni requiere instalación.
 
 ## Ejecución
 Abrir `index.html` en un navegador, no necesita servidor. Lo puede ejecutar en el navegador, con visual studio code, o bien simplemente entrando al otro link a github que enviamos por classroom
