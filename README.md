@@ -14,7 +14,7 @@ Simulador interactivo de cargas puntuales en 1D o 2D. Calcula con la ley de Coul
 HTML5 Canvas y JavaScript. No usa librerías externas ni requiere instalación.
 
 ## Ejecución
-Abrir `index.html` en un navegador, no necesita servidor. Lo puede ejecutar en el navegador, con visual studio code, o bien simplemente entrando al otro link a github que enviamos por classroom
+Abrir `index.html` en un navegador, no requiere un servidor, tambien lo puede ejecutar en el navegador, con visual studio code, o bien simplemente entrando al otro link a github que enviamos por classroom
 
 ## Estructura
 ```
